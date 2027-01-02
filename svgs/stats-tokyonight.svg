@@ -7,8 +7,8 @@
   role="img"
   aria-labelledby="descId"
 >
-  <title id="titleId">Mehdi Khorshidi far's GitHub Stats, Rank: A (18th percentile)</title>
-  <desc id="descId">Total Stars Earned: 251, Total Commits: 4503, Total PRs: 91, Total Issues: 322, Contributed to (last year): 3</desc>
+  <title id="titleId">Mehdi Khorshidi far's GitHub Stats, Rank: A (17th percentile)</title>
+  <desc id="descId">Total Stars Earned: 251, Total Commits: 4505, Total PRs: 91, Total Issues: 322, Contributed to (last year): 3</desc>
   <style>
     
     .header {
@@ -66,7 +66,7 @@
     }
     @keyframes rankAnimation {
       from { stroke-dashoffset: 251.32741228718345; }
-      to { stroke-dashoffset: 43.98304621225674; }
+      to { stroke-dashoffset: 43.980254352740566; }
     }
   </style>
 
